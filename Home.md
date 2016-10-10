@@ -72,39 +72,39 @@ The source of these modules are :
 	
 11) Open the "main.conf" file in /var/www/cgi-bin/lims/ directory and complete the information as follow :	
 
-1. USERNAME = root
+ USERNAME = root
 
-2.PASSWORD = YOUR PASSWORD OF THE ROOT
+ PASSWORD = YOUR PASSWORD OF THE ROOT
 
-3.DATABASE = gpm (YOUR DATABASE-NAME YOU CREATED ON STEP13)
+ DATABASE = gpm (YOUR DATABASE-NAME YOU CREATED ON STEP13)
 
-4.DBHOST = localhost
+ DBHOST = localhost
 
-5.HOSTURL = http://YOUR-HOSTURL
+ HOSTURL = http://YOUR-HOSTURL
 
-6.CGIBINDIR = /var/www/cgi-bin/lims
+ CGIBINDIR = /var/www/cgi-bin/lims
 
-7.CGIBIN = /cgi-bin/lims
+ CGIBIN = /cgi-bin/lims
 
-8.HTMLDIR = /var/www/html/lims
+ HTMLDIR = /var/www/html/lims
 
-9.HTDOCS =  /lims
+ HTDOCS =  /lims
 
-10.DATADIR = /var/www/html/lims/data
+ DATADIR = /var/www/html/lims/data
 
-11.TMPDIR = /var/www/html/lims/data/tmp
+ TMPDIR = /var/www/html/lims/data/tmp
 
-12.TMPURL = /lims/data/tmp
+ TMPURL = /lims/data/tmp
 
-13.JOBDIR = /var/www/html/lims/data/jobs
+ JOBDIR = /var/www/html/lims/data/jobs
 
-14.VECTOR = /var/www/html/lims/data/pAGIBAC1_HindIII.txt
+ VECTOR = /var/www/html/lims/data/pAGIBAC1_HindIII.txt
 
-15.VECTORLENGTH = 7522
+ VECTORLENGTH = 7522
 
-16.POLISHED = /var/www/html/lims/data/polished
+ POLISHED = /var/www/html/lims/data/polished
 
-17.POLISHEDURL = /lims/data/polished
+ POLISHEDURL = /lims/data/polished
 
 Make sure that you enter the correct path of your files and don't forget to bring the directory name you created on step 2. In this text we add "lims" into the path.
 
