@@ -54,7 +54,7 @@ The source of these modules are :
 
 	JSON http://search.cpan.org/~makamaka/JSON-2.53/lib/JSON.pm
 
-9) Download the blast+(ftp://ftp.ncbi.nih.gov/blast/) then install it in /usr/biosoft/ directory and create symbol link in the /usr/www/cgi-bin/lims/ document by using the command : 
+9) Download the blast+(ftp://ftp.ncbi.nih.gov/blast/) then install it in /usr/biosoft/ directory and create symbol link in the /var/www/cgi-bin/lims/ document by using the command : 
 
 	$ ln -s /usr/biosoft/blast+/
 
