@@ -108,7 +108,7 @@ The source of these modules are :
 
 Make sure that you enter the correct path of your files and don't forget to bring the directory name you created on step 2. In this text we add "lims" into the path.
 
-12) To optimize GPM, enlarge the number of "max_allowed_packet" to "128M" in the /etc/my.cnf file. 
+12) To optimize GPM, enlarge the number of "max_allowed_packet" to "128M", set "ft_min_word_len" (The minimum length of the word to be included in a MyISAM FULLTEXT index.) to "1" in the /etc/my.cnf file. 
 
 13) Visit your local instance at http://YOUR-HOSTURL/lims on your Server. The username and password are "admin/admin".
 
