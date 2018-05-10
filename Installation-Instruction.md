@@ -40,7 +40,7 @@
 
 `$ cpan JSON`
 
-The source of these modules are :
+The source of these modules are:
 
 	Scalable Vector Graphics (SVG) Library http://search.cpan.org/dist/SVG/
 
@@ -52,11 +52,11 @@ The source of these modules are :
 
 	JSON http://search.cpan.org/~makamaka/JSON-2.53/lib/JSON.pm
 
-9) Download the blast+(ftp://ftp.ncbi.nih.gov/blast/) then install it in /usr/biosoft/ directory and create symbol link in the /var/www/cgi-bin/lims/ document by using the command : 
+9) Download the blast+(ftp://ftp.ncbi.nih.gov/blast/) then install it in /usr/biosoft/ directory and create symbol link in the /var/www/cgi-bin/lims/ document by using the command: 
 
 `$ ln -s /usr/biosoft/blast+/`
 
-10) Make a new database named "gpm" for GPM by mysql. The command are :
+10) Make a new database named "gpm" for GPM by mysql. The command are:
 
 `$ mysql -u root -p`
 
@@ -68,7 +68,7 @@ The source of these modules are :
 
 `mysql> source /LIMS-master/sql/lims.sql`
 	
-11) Open the "main.conf" file in /var/www/cgi-bin/lims/ directory and complete the information as follow :	
+11) Open the "main.conf" file in /var/www/cgi-bin/lims/ directory and complete the information as follow:
 
 	USERNAME = root
 
