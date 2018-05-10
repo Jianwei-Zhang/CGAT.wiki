@@ -110,4 +110,24 @@ Make sure that you enter the correct path of your files and don't forget to brin
 
 13) Visit your local instance at http://YOUR-HOSTURL/lims on your Server. The username and password are "admin/admin".
 
+## Required Programs, JavaScript Libraries and Perl Modules
+
+BLAST+ ftp://ftp.ncbi.nih.gov/blast/
+
+Scalable Vector Graphics (SVG) Library http://search.cpan.org/dist/SVG/
+
+CGI http://search.cpan.org/dist/CGI/
+
+URI-Escape-XS http://search.cpan.org/dist/URI-Escape-XS/
+
+Math::Trig http://search.cpan.org/~zefram/Math-Complex-1.59/lib/Math/Trig.pm
+
+JSON http://search.cpan.org/~makamaka/JSON-2.53/lib/JSON.pm
+
+JSON::XS http://search.cpan.org/~mlehmann/JSON-XS-3.04/XS.pm
+
+jQuery http://jquery.com/
+
+jQuery UI http://jqueryui.com/
+
 Before loading data, please make sure the above link is alive. Any questions during installation, please contact Jianwei Zhang (jzhang@mail.hzau.edu.cn).
