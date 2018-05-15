@@ -2,4 +2,4 @@
 
 [Installation instruction](https://github.com/Jianwei-Zhang/LIMS/wiki/Installation-Instruction)
 
-[GPM Manual] (https://github.com/Jianwei-Zhang/LIMS/wiki/GPM-Manual)
+[GPM Manual](https://github.com/Jianwei-Zhang/LIMS/wiki/GPM-Manual)
