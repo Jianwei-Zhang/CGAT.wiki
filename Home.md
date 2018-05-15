@@ -1,5 +1,4 @@
-![Pangu](https://github.com/Jianwei-Zhang/LIMS/blob/master/htdocs/images/logo.png)
-Welcome to the LIMS wiki!
+# Welcome to the ![Pangu](https://github.com/Jianwei-Zhang/LIMS/blob/master/htdocs/images/logo.png) LIMS wiki!
 
 Installation instruction
 
